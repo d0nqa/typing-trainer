@@ -1,6 +1,6 @@
 from nicegui import ui, app
 from lesson_data import LESSONS
-from progress_manager import get_next_level, reset_progress
+from progress_manager import get_next_level
 
 def create_review(title, review_type, number):
     
@@ -38,8 +38,6 @@ def create_lessons_page():  #создает страницу с уроками
 
             
         ui.label('Выбор урока').classes('lessons-title')
-        
-        ui.button('Сбросить', on_click=lambda: (reset_progress(), ui.navigate.to('/lessons')))
 
         ui.label('Изучай буквы, проходи уровни и закрепляй навыки.').classes('lessons-description')
 
